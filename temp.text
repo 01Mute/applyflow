@@ -1,0 +1,9 @@
+cd /c/applyflow
+
+docker compose up -d
+
+set -a
+source .env
+set +a
+
+./gradlew bootRun
