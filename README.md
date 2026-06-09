@@ -13,3 +13,20 @@ Feature
     - 회사 등록
     - 회사 목록 조회
     - 회사 상세 조회
+
+
+COMPANY
+POST    | /api/companies       | 회사등록
+GET     | /api/companies       | 회사 목록 조회
+GET     | /api/companies/{id}  | 회사 상세 조회
+DELETE  | /api/companies/{id}
+
+JOB POSTING
+POST    | /api/job-postings         | 채용공고 등록
+GET     | /api/job-postings         | 채용공고 목록 조회
+GET     | /api/job-postings/{id}    | 채용고옥 상세 조회
+
+APPLICATION
+POST    | /api/applications             | 지원내역 등록
+GET     | /api/applications             | 지원내역 목록 조회
+PATCH   | /api/applications/{id}/status | 지원상태
